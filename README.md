@@ -165,3 +165,9 @@ or insde of the container
 ```sh
 docker-compose run web npm run lint:fix
 ```
+
+## Development log
+
+### 2026-03-22
+- Rewrite the test fixture so a failure names the thing that actually failed.
+- Unify the retry ladder so a stale cache cannot outlive its source.
