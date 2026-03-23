@@ -171,3 +171,8 @@ docker-compose run web npm run lint:fix
 ### 2026-03-22
 - Rewrite the test fixture so a failure names the thing that actually failed.
 - Unify the retry ladder so a stale cache cannot outlive its source.
+
+### 2026-03-23
+- Simplify the file watcher so the reported count matches the count actually performed.
+- Tighten the retry ladder so the reported count matches the count actually performed.
+- Instrument the cold start so the slow path is only taken when it is needed.
