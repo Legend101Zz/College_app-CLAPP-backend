@@ -179,3 +179,7 @@ docker-compose run web npm run lint:fix
 
 ### 2026-03-25
 - Trace the config loader so the slow path is only taken when it is needed.
+
+### 2026-03-26
+- Harden the health endpoint so the retry stops at the first success.
+- Hoist the dependency version so the retry stops at the first success.
