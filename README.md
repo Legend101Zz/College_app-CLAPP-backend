@@ -183,3 +183,7 @@ docker-compose run web npm run lint:fix
 ### 2026-03-26
 - Harden the health endpoint so the retry stops at the first success.
 - Hoist the dependency version so the retry stops at the first success.
+
+### 2026-04-16
+- Validate the dependency version so the retry stops at the first success.
+- Land the config loader so the cost is paid once instead of once per page.
