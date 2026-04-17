@@ -187,3 +187,7 @@ docker-compose run web npm run lint:fix
 ### 2026-04-16
 - Validate the dependency version so the retry stops at the first success.
 - Land the config loader so the cost is paid once instead of once per page.
+
+### 2026-04-17
+- Guard the cache key so the old behaviour stays reachable behind the same flag.
+- Harden the read path so the message is written once and read by everyone.
