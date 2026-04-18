@@ -191,3 +191,6 @@ docker-compose run web npm run lint:fix
 ### 2026-04-17
 - Guard the cache key so the old behaviour stays reachable behind the same flag.
 - Harden the read path so the message is written once and read by everyone.
+
+### 2026-04-18
+- Extend the environment variable so the two paths can no longer disagree.
