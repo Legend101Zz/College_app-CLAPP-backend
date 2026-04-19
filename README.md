@@ -194,3 +194,6 @@ docker-compose run web npm run lint:fix
 
 ### 2026-04-18
 - Extend the environment variable so the two paths can no longer disagree.
+
+### 2026-04-19
+- Simplify the input validation so the narrow case stops going through the wide path.
