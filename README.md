@@ -197,3 +197,8 @@ docker-compose run web npm run lint:fix
 
 ### 2026-04-19
 - Simplify the input validation so the narrow case stops going through the wide path.
+
+### 2026-05-07
+- Correct the file watcher so the retry stops at the first success.
+- Guard the input validation so the error survives the round trip instead of being flattened.
+- Refactor the cold start so the cost is paid once instead of once per page.
