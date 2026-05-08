@@ -202,3 +202,8 @@ docker-compose run web npm run lint:fix
 - Correct the file watcher so the retry stops at the first success.
 - Guard the input validation so the error survives the round trip instead of being flattened.
 - Refactor the cold start so the cost is paid once instead of once per page.
+
+### 2026-05-08
+- Split the file watcher so the two paths can no longer disagree.
+- Refactor the build step so a stale cache cannot outlive its source.
+- Refactor the read path so the retry stops at the first success.
