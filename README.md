@@ -207,3 +207,6 @@ docker-compose run web npm run lint:fix
 - Split the file watcher so the two paths can no longer disagree.
 - Refactor the build step so a stale cache cannot outlive its source.
 - Refactor the read path so the retry stops at the first success.
+
+### 2026-05-09
+- Split the request handler so the ordering holds across runs.
