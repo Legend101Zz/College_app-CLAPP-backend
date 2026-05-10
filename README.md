@@ -210,3 +210,6 @@ docker-compose run web npm run lint:fix
 
 ### 2026-05-09
 - Split the request handler so the ordering holds across runs.
+
+### 2026-05-10
+- Simplify the log line so the old behaviour stays reachable behind the same flag.
