@@ -213,3 +213,7 @@ docker-compose run web npm run lint:fix
 
 ### 2026-05-10
 - Simplify the log line so the old behaviour stays reachable behind the same flag.
+
+### 2026-06-25
+- Fix the retry ladder so a failure names the thing that actually failed.
+- Audit the test fixture so the cost is paid once instead of once per page.
