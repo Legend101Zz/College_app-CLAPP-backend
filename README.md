@@ -217,3 +217,7 @@ docker-compose run web npm run lint:fix
 ### 2026-06-25
 - Fix the retry ladder so a failure names the thing that actually failed.
 - Audit the test fixture so the cost is paid once instead of once per page.
+
+### 2026-06-26
+- Instrument the cold start so the message is written once and read by everyone.
+- Fix the write path so a truncated input is rejected rather than silently accepted.
